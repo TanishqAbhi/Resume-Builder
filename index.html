@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href = "style.css">
+</head>
+<body>
+
+    <!--Header-->
+
+    <header class = "topbar">
+        <div class = "container">
+            <h1>Resume Builder</h1>
+            <p>Create Your Proffesional Resume</p>
+        </div>
+    </header>
+    
+    <!--Main Section-->
+
+    <main class = "builder">
+        
+<section class="editor">
+
+    <!--PERSONAL INFORMATION--->
+
+    <div class="card">
+
+        <div class="section-heading">
+
+            <div>
+
+                <h2>Personal Information</h2>
+
+                <p>
+                    Enter your basic information
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORM GRID -->
+
+        <div class="form-grid">
+
+
+            <!-- Full Name -->
+
+            <div class="form-group">
+
+                <label for="nameInput">
+                    Full Name *
+                </label>
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="John Doe"
+                >
+
+            </div>
+
+
+            <!-- Professional Title -->
+
+            <div class="form-group">
+
+                <label for="jobInput">
+                    Professional Title
+                </label>
+
+                <input
+                    type="text"
+                    id="jobInput"
+                    placeholder="Frontend Developer"
+                >
+
+            </div>
+
+
+            <!-- Email -->
+
+            <div class="form-group">
+
+                <label for="emailInput">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="emailInput"
+                    placeholder="john@example.com"
+                >
+
+            </div>
+
+
+            <!-- Phone -->
+
+            <div class="form-group">
+
+                <label for="phoneInput">
+                    Phone
+                </label>
+
+                <input
+                    type="tel"
+                    id="phoneInput"
+                    placeholder="+91 9876543210"
+                >
+
+            </div>
+
+
+            <!-- Location -->
+
+            <div class="form-group">
+
+                <label for="locationInput">
+                    Location
+                </label>
+
+                <input
+                    type="text"
+                    id="locationInput"
+                    placeholder="Hyderabad, India"
+                >
+
+            </div>
+
+
+            <!-- LinkedIn -->
+
+            <div class="form-group">
+
+                <label for="linkedinInput">
+                    LinkedIn
+                </label>
+
+                <input
+                    type="url"
+                    id="linkedinInput"
+                    placeholder="https://linkedin.com/in/username"
+                >
+
+            </div>
+
+
+            <!-- GitHub -->
+
+            <div class="form-group">
+
+                <label for="githubInput">
+                    GitHub
+                </label>
+
+                <input
+                    type="url"
+                    id="githubInput"
+                    placeholder="https://github.com/username"
+                >
+
+            </div>
+
+
+            <!-- Portfolio -->
+
+            <div class="form-group">
+
+                <label for="portfolioInput">
+                    Portfolio
+                </label>
+
+                <input
+                    type="url"
+                    id="portfolioInput"
+                    placeholder="https://yourportfolio.com"
+                >
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <!--PROFESSIONAL SUMMARY-->
+
+<div class="card summary-card">
+
+    <div class="section-heading">
+
+        <h2>Professional Summary</h2>
+
+        <p>
+            Write a short summary about yourself
+        </p>
+
+    </div>
+
+
+    <div class="form-group">
+
+        <label for="summaryInput">
+            Professional Summary
+        </label>
+
+        <textarea
+            id="summaryInput"
+            rows="6"
+            maxlength="500"
+            placeholder="Write a professional summary about yourself..."
+        ></textarea>
+
+    </div>
+
+</div>
+
+<!--EDUCATION-->
+
+<div class="card education-card">
+
+    <div class="section-heading">
+
+        <h2>Education</h2>
+
+        <p>
+            Add your educational qualifications
+        </p>
+
+    </div>
+
+
+    <!-- Dynamic Education Forms -->
+
+    <div id="educationForms">
+
+        <div class="education-form">
+
+            <div class="form-group">
+
+                <label>
+                    Degree *
+                </label>
+
+                <input
+                    type="text"
+                    class="degreeInput"
+                    placeholder="B.Tech in Computer Science"
+                >
+
+            </div>
+
+
+            <div class="form-group education-field">
+
+                <label>
+                    University / College *
+                </label>
+
+                <input
+                    type="text"
+                    class="universityInput"
+                    placeholder="JNTU University"
+                >
+
+            </div>
+
+
+            <div class="education-years">
+
+                <div class="form-group">
+
+                    <label>
+                        Start Year
+                    </label>
+
+                    <input
+                        type="text"
+                        class="startYearInput"
+                        placeholder="2022"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        End Year
+                    </label>
+
+                    <input
+                        type="text"
+                        class="endYearInput"
+                        placeholder="2026"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <button
+        type="button"
+        id="addEducationBtn"
+        class="add-btn">
+
+        + Add Education
+
+    </button>
+
+</div>
+
+<!--WORK EXPERIENCE-->
+
+<div class="card experience-card">
+
+    <div class="section-heading">
+
+        <h2>Work Experience</h2>
+
+        <p>
+            Add your professional experience
+        </p>
+
+    </div>
+
+
+    <!-- Dynamic Experience Forms -->
+
+    <div id="experienceForms">
+
+        <div class="experience-form">
+
+            <!-- Job Title -->
+
+            <div class="form-group">
+
+                <label>
+                    Job Title *
+                </label>
+
+                <input
+                    type="text"
+                    class="jobTitleInput"
+                    placeholder="Frontend Developer"
+                >
+
+            </div>
+
+
+            <!-- Company -->
+
+            <div class="form-group experience-field">
+
+                <label>
+                    Company *
+                </label>
+
+                <input
+                    type="text"
+                    class="companyInput"
+                    placeholder="ABC Technologies"
+                >
+
+            </div>
+
+
+            <!-- Dates -->
+
+            <div class="experience-years">
+
+                <div class="form-group">
+
+                    <label>
+                        Start Date
+                    </label>
+
+                    <input
+                        type="text"
+                        class="startDateInput"
+                        placeholder="June 2024"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        End Date
+                    </label>
+
+                    <input
+                        type="text"
+                        class="endDateInput"
+                        placeholder="Present"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Description -->
+
+            <div class="form-group experience-description">
+
+                <label>
+                    Description
+                </label>
+
+                <textarea
+                    class="descriptionInput"
+                    rows="5"
+                    placeholder="Describe your responsibilities and achievements..."
+                ></textarea>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Add Experience Button -->
+
+    <button
+        type="button"
+        id="addExperienceBtn"
+        class="add-btn">
+
+        + Add Experience
+
+    </button>
+
+</div>
+
+<!--PROJECTS-->
+
+<div class="card projects-card">
+
+    <div class="section-heading">
+
+        <h2>Projects</h2>
+
+        <p>
+            Add your professional projects
+        </p>
+
+    </div>
+
+
+    <!-- Dynamic Project Forms -->
+
+    <div id="projectForms">
+
+        <div class="project-form">
+
+            <!-- Project Name -->
+
+            <div class="form-group">
+
+                <label>
+                    Project Name *
+                </label>
+
+                <input
+                    type="text"
+                    class="projectNameInput"
+                    placeholder="Shop Zone - E-Commerce Website"
+                >
+
+            </div>
+
+
+            <!-- Technologies -->
+
+            <div class="form-group project-field">
+
+                <label>
+                    Technologies
+                </label>
+
+                <input
+                    type="text"
+                    class="technologiesInput"
+                    placeholder="HTML, CSS, JavaScript, React"
+                >
+
+            </div>
+
+
+            <!-- Project Link -->
+
+            <div class="form-group project-field">
+
+                <label>
+                    Project Link
+                </label>
+
+                <input
+                    type="url"
+                    class="projectLinkInput"
+                    placeholder="https://example.com"
+                >
+
+            </div>
+
+
+            <!-- Description -->
+
+            <div class="form-group project-description">
+
+                <label>
+                    Description
+                </label>
+
+                <textarea
+                    class="projectDescriptionInput"
+                    rows="5"
+                    placeholder="Describe your project, features and achievements..."
+                ></textarea>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Add Project Button -->
+
+    <button
+        type="button"
+        id="addProjectBtn"
+        class="add-btn">
+
+        + Add Project
+
+    </button>
+
+</div>
+
+<!--SKILLS-->
+
+<div class="card skills-card">
+
+    <div class="section-heading">
+
+        <h2>Skills</h2>
+
+        <p>
+            Add your technical and professional skills
+        </p>
+
+    </div>
+
+
+    <div class="form-group">
+
+        <label for="skillInput">
+            Skill
+        </label>
+
+        <div class="skill-input-row">
+
+            <input
+                type="text"
+                id="skillInput"
+                placeholder="e.g. JavaScript"
+            >
+
+            <button
+                type="button"
+                id="addSkillBtn"
+                class="skill-add-btn">
+
+                Add Skill
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Skills added by the user -->
+
+    <div
+        id="skillTags"
+        class="skill-tags">
+    </div>
+
+</div>
+
+<!--CERTIFICATIONS & ACHIEVEMENTS-->
+
+<div class="card certification-card">
+
+    <div class="section-heading">
+
+        <h2>Certifications & Achievements</h2>
+
+        <p>
+            Add your certifications, awards and achievements
+        </p>
+
+    </div>
+
+
+    <div id="certificationForms">
+
+        <div class="certification-form">
+
+            <!-- Certification Name -->
+
+            <div class="form-group">
+
+                <label>
+                    Certification / Achievement *
+                </label>
+
+                <input
+                    type="text"
+                    class="certificationNameInput"
+                    placeholder="JavaScript Certification"
+                >
+
+            </div>
+
+
+            <!-- Organization -->
+
+            <div class="form-group certification-field">
+
+                <label>
+                    Organization
+                </label>
+
+                <input
+                    type="text"
+                    class="organizationInput"
+                    placeholder="Coursera"
+                >
+
+            </div>
+
+
+            <!-- Year -->
+
+            <div class="form-group certification-field">
+
+                <label>
+                    Year
+                </label>
+
+                <input
+                    type="text"
+                    class="certificationYearInput"
+                    placeholder="2026"
+                >
+
+            </div>
+
+
+            <!-- Credential Link -->
+
+            <div class="form-group certification-field">
+
+                <label>
+                    Credential Link
+                </label>
+
+                <input
+                    type="url"
+                    class="credentialLinkInput"
+                    placeholder="https://example.com/certificate"
+                >
+
+            </div>
+
+
+            <!-- Description -->
+
+            <div class="form-group certification-description">
+
+                <label>
+                    Description
+                </label>
+
+                <textarea
+                    class="certificationDescriptionInput"
+                    rows="4"
+                    placeholder="Describe your certification or achievement..."
+                ></textarea>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Add Button -->
+
+    <button
+        type="button"
+        id="addCertificationBtn"
+        class="add-btn">
+
+        + Add Certification
+
+    </button>
+
+</div>
+
+
+<!--LANGUAGES -->
+
+<div class="card languages-card">
+
+    <div class="section-heading">
+
+        <h2>Languages</h2>
+
+        <p>
+            Add the languages you know
+        </p>
+
+    </div>
+
+
+    <div class="form-group">
+
+        <label for="languageInput">
+            Language
+        </label>
+
+        <div class="skill-input-row">
+
+            <input
+                type="text"
+                id="languageInput"
+                placeholder="e.g. English"
+            >
+
+            <button
+                type="button"
+                id="addLanguageBtn"
+                class="skill-add-btn">
+
+                Add Language
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="languageTags"
+        class="skill-tags">
+    </div>
+
+</div>
+
+
+<!--INTEREST-->
+
+<div class="card interests-card">
+
+    <div class="section-heading">
+
+        <h2>Interests</h2>
+
+        <p>
+            Add your professional or personal interests
+        </p>
+
+    </div>
+
+
+    <div class="form-group">
+
+        <label for="interestInput">
+            Interest
+        </label>
+
+        <div class="skill-input-row">
+
+            <input
+                type="text"
+                id="interestInput"
+                placeholder="e.g. Web Development"
+            >
+
+            <button
+                type="button"
+                id="addInterestBtn"
+                class="skill-add-btn">
+
+                Add Interest
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="interestTags"
+        class="skill-tags">
+    </div>
+
+</div>
+
+</section>
+
+        <section class = "preview">
+            <div class = "resume">
+                <header class = "resume-header">
+                    <h1><span id = "previewName">Your Name</span></h1>
+                    <h2><span id = "previewJob">Proffesional Title</span></h2>
+                    <div class = "contact-info">
+                        <span id = "previewEmail">
+                            email@example.com
+                        </span>
+
+                        <span class = "separator">
+                            .
+                        </span>
+                        <span id = "previewPhone">
+                           +91 6303176471
+                        </span>
+                        <span class="separator">
+                            .
+                        </span>
+                        <span id ="previewLocation">
+                            Hyderabad , India
+
+                        </span>
+
+                    </div>
+                    <div class = "social-links">
+                        <a
+                        id = "previewLinkedin"
+                        href="#"
+                        target="_blank">
+
+                        LinkedIn
+                    </a>
+                    <span>.</span>
+
+                    <a
+                        id = "previewGithub"
+                        href="#"
+                        target="_blank">
+
+                        GitHub
+                    </a>
+                    <span>.</span>
+
+                    <a
+                        id = "previewPortfolio"
+                        href="#"
+                        target="_blank">
+
+                        Portfolio
+                    </a>
+                    </div>
+                </header>
+
+                <section class = "resume-section">
+                    <h3>Professional Summary</h3>
+                    <p id = "previewSummary">Your proffesional summary will appear here.</p>
+                </section>
+
+                <section class = "resume-section">
+                    <h3>Education</h3>
+                    <div id = "previewEducation">
+                        <div class = "resume-item">
+                            <div class="item-header">
+                                <strong>
+                                    Your Degree
+                                </strong>
+
+                                <span>
+                                    2022 - 2026
+                                </span>
+                            </div>
+                            <p>
+                                Your University
+                            </p>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class = "resume-section">
+                    <h3>Experience</h3>
+                    <div id = "previewExperience">
+                        <div class = "resume-item">
+                            <div class="item-header">
+                                <strong>
+                                    Your Job Title
+                                </strong>
+
+                                <span>
+                                    2025 - Present
+                                </span>
+                            </div>
+                            <p>
+                                Your Company
+                            </p>
+
+                            <p>
+                                Youe experience descriptionwill appear here.
+                            </p>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class = "resume-section">
+                    <h3>Projects</h3>
+                    <div id = "previewProjects">
+                        <div class = "resume-item">
+                            <div class="item-header">
+                                <strong>
+                                    Your Project Name
+                                </strong>
+
+                                <span>
+                                    Your Project
+                                </span>
+                            </div>
+                            <p>
+                                Your Project description will appear here.
+                            </p>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class = "resume-section">
+                    <h3>Skills</h3>
+                    <div id = "previewSkills"
+                        class="skills-container">
+
+                                <span class=""skill-badge>
+                                    HTML
+                                </span>
+
+                                <span class=""skill-badge>
+                                    CSS
+                                </span>
+
+                                <span class=""skill-badge>
+                                    JavaScript
+                                </span>
+
+                            </div>
+                </section>
+
+                
+                <section class = "resume-section">
+                    <h3>Certifications</h3>
+                    <div id = "previewCertifications">
+                        <div class = "resume-item">
+                                <strong>
+                                    Your Certification
+                                </strong>
+
+                                <p>Issuing Organization</p>
+                           
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="resume-section">
+
+                    <h3>LANGUAGES</h3>
+
+                    <div
+                        id="previewLanguages"
+                        class="resume-inline-list">
+                    </div>
+
+                </section>
+
+                <section class="resume-section">
+
+                    <h3>INTERESTS</h3>
+
+                    <div
+                        id="previewInterests"
+                        class="resume-inline-list">
+                    </div>
+
+                </section>
+
+        </div>
+
+    </main>
+
+    <script src = "logic.js"></script>
+</body>
+</html>
